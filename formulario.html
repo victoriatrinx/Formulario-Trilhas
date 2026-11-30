@@ -1,11 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulário de inscrição — Programa Trilhas</title>
+  <link rel="stylesheet" href="formulario.css" />
 </head>
 <body>
-    
+  <main class="pagina-inscricao">
+    <!-- LADO ESQUERDO: Cabeçalho (Pessoa 1) + Miolo do Formulário (Pessoa 2) -->
+    <section class="coluna-formulario">
+      <div class="conteudo-formulario">
+        <header class="cabecalho-formulario">
+          <h1>Formulário de inscrição</h1>
+          <p class="subtitulo">
+            Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.
+          </p>
+        </header>
+
+        <!-- ESPAÇO DA PESSOA 2 (Victória): Campos do formulário e botões -->
+        <div id="espaco-formulario-victoria">
+          <!-- A Victória vai inserir os inputs aqui -->
+        </div>
+      </div>
+    </section>
+
+    <!-- LADO DIREITO (Pessoa 1): Ilustração e Rodapé com a marca -->
+    <aside class="coluna-ilustracao">
+      <div class="ilustracao-card">
+        <svg class="ilustracao-svg" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="205" cy="285" rx="125" ry="62" fill="#EEF2FF" />
+          <path d="M105 215L145 202L152 252L112 265L105 215Z" fill="#FB923C" />
+          <path d="M116 211L136 205L138 222L118 228L116 211Z" fill="#FDBA74" />
+          <rect x="160" y="254" width="96" height="16" rx="3" fill="#1E3A8A" />
+          <rect x="166" y="238" width="84" height="16" rx="3" fill="#FFFFFF" stroke="#CBD5E1" />
+          <rect x="156" y="220" width="102" height="18" rx="3" fill="#0F172A" />
+          <rect x="206" y="132" width="6" height="18" rx="3" fill="#FDBA74" />
+          <circle cx="209" cy="116" r="20" fill="#FDBA74" />
+          <path d="M189 114C189 99 201 91 214 93C224 95 229 103 229 112C222 106 210 104 189 114Z" fill="#1E293B" />
+          <circle cx="203" cy="117" r="2" fill="#1E293B" />
+          <circle cx="216" cy="117" r="2" fill="#1E293B" />
+          <path d="M205 125C208 128 212 128 215 125" stroke="#9A3412" stroke-width="2" stroke-linecap="round" />
+          <path d="M186 150C186 142 195 138 209 138C223 138 232 142 232 150L238 192H180L186 150Z" fill="#FFFFFF" />
+          <path d="M192 154L168 172L194 180" stroke="#FDBA74" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M226 154L244 174L222 182" stroke="#FDBA74" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M184 192H234L246 220H214L206 204L196 220H170L184 192Z" fill="#1D4ED8" />
+          <path d="M162 172L198 164L204 182L168 190L162 172Z" fill="#94A3B8" />
+          <path d="M168 190L204 182L206 186L170 194L168 190Z" fill="#475569" />
+          <rect x="278" y="102" width="24" height="158" rx="3" fill="#F97316" />
+          <polygon points="278,102 290,74 302,102" fill="#FDE68A" />
+          <polygon points="287,81 290,74 293,81" fill="#1E293B" />
+          <rect x="278" y="252" width="24" height="10" rx="2" fill="#E2E8F0" />
+        </svg>
+
+        <footer class="marca-rodape">
+          <span class="marca-trilhas">
+            <span class="icone-trilhas"></span>
+            trilhas
+          </span>
+          <span class="divisor-marca">|</span>
+          <span class="marca-inova">
+            <strong>INOVA</strong>
+            <small>Maranhão</small>
+          </span>
+        </footer>
+      </div>
+    </aside>
+  </main>
+
+  <script src="formulario.js"></script>
 </body>
 </html>
