@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.pagina-inscricao {
+  min-height: 100vh;
+  display: flex;
+}
+
+.coluna-formulario {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 48px 56px;
+  display: flex;
+  justify-content: center;
+}
+
+.conteudo-formulario {
+  width: 100%;
+  max-width: 520px;
+}
+
+.cabecalho-formulario {
+  margin-bottom: 28px;
+}
+
+.cabecalho-formulario h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.coluna-ilustracao {
+  width: 44%;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  padding: 40px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ilustracao-card {
+  width: 100%;
+  max-width: 420px;
+  min-height: 82vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ilustracao-svg {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+}
+
+.marca-rodape {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 24px;
+  font-size: 14px;
+}
+
+.marca-trilhas {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.icone-trilhas {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background-color: #38bdf8;
+  display: inline-block;
+}
+
+.divisor-marca {
+  opacity: 0.6;
+}
+
+.marca-inova {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.marca-inova small {
+  font-size: 11px;
+  opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+  .pagina-inscricao {
+    flex-direction: column;
+  }
+
+  .coluna-formulario {
+    padding: 32px 24px;
+  }
+
+  .coluna-ilustracao {
+    width: 100%;
+    padding: 32px 24px;
+  }
+
+  .ilustracao-card {
+    min-height: auto;
+    gap: 24px;
+  }
+}
