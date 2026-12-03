@@ -46,7 +46,8 @@ body {
 }
 
 .coluna-ilustracao {
-  width: 44%;
+  width: 36%;
+  flex-shrink: 0;
   background-color: #1d4ed8;
   color: #ffffff;
   padding: 40px 36px;
@@ -128,4 +129,126 @@ body {
     min-height: auto;
     gap: 24px;
   }
+}
+
+
+
+#espaco-formulario {
+    width: 100%;
+}
+
+#espaco-formulario form {
+    width: 100%;
+}
+
+#espaco-formulario form > label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #334155;
+    margin-top: 17px;
+    margin-bottom: 7px;
+}
+
+#espaco-formulario form > input,
+#espaco-formulario form > select {
+    display: block;
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #334155;
+
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#espaco-formulario form > label:first-child {
+    margin-top: 0;
+}
+
+#espaco-formulario form > input:focus,
+#espaco-formulario form > select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+#espaco-formulario input::placeholder {
+    color: #94a3b8;
+}
+
+#espaco-formulario select {
+    cursor: pointer;
+}
+
+
+#espaco-formulario form > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 22px;
+}
+
+#espaco-formulario form > div input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+#espaco-formulario form > div label {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #475569;
+}
+
+#espaco-formulario form a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+#espaco-formulario form a:hover {
+    text-decoration: underline;
+}
+
+
+#espaco-formulario form > button {
+    margin-top: 24px;
+    padding: 12px 20px;
+
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#espaco-formulario form > button[type="reset"] {
+    color: #475569;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+}
+
+#espaco-formulario form > button[type="reset"]:hover {
+    background-color: #f1f5f9;
+}
+
+#espaco-formulario form > button[type="submit"] {
+    float: right;
+    color: #ffffff;
+    background-color: #e87961;
+    border: 1px solid #e87961;
+}
+
+#espaco-formulario form > button[type="submit"]:hover {
+    background-color: #dc654e;
+    border-color: #dc654e;
 }
